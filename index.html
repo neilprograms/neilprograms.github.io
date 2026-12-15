@@ -1,11 +1,11 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Neil Kakhandiki | Mathematics</title>
+    <title>Neil Kakhandiki</title>
 
     <style>
         * {
@@ -14,26 +14,26 @@
 
         body {
             margin: 0;
-            background: #fff;
+            background: white;
             color: #292929;
             font-family: Georgia, "Times New Roman", serif;
             line-height: 1.7;
         }
 
         .container {
-            max-width: 850px;
-            margin: 65px auto;
+            max-width: 800px;
+            margin: 70px auto;
             padding: 0 25px;
         }
 
         header {
-            margin-bottom: 35px;
+            margin-bottom: 30px;
         }
 
         h1 {
             font-size: 2.3rem;
             font-weight: normal;
-            margin-bottom: 3px;
+            margin: 0;
         }
 
         .subtitle {
@@ -51,27 +51,28 @@
         nav a {
             color: #555;
             text-decoration: none;
-            margin-right: 22px;
+            margin-right: 25px;
             font-size: 0.95rem;
         }
 
         nav a:hover {
+            color: #315b82;
             text-decoration: underline;
         }
 
         h2 {
             font-size: 1.4rem;
             font-weight: normal;
-            margin-top: 42px;
-            margin-bottom: 15px;
             border-bottom: 1px solid #eee;
             padding-bottom: 7px;
+            margin-top: 35px;
+            margin-bottom: 20px;
         }
 
         h3 {
-            font-size: 1.08rem;
+            font-size: 1.1rem;
             font-weight: normal;
-            margin-bottom: 3px;
+            margin: 0 0 5px;
         }
 
         p {
@@ -87,47 +88,27 @@
             text-decoration: underline;
         }
 
-        /* Document entries */
-
-        .item {
-            padding: 13px 0;
-            border-bottom: 1px solid #eee;
-        }
-
-        .item-title {
-            font-size: 1.05rem;
+        .entry {
+            margin-bottom: 27px;
         }
 
         .description {
-            color: #777;
-            font-size: 0.91rem;
-            margin-top: 3px;
-            line-height: 1.5;
+            color: #555;
+            font-size: 0.94rem;
+            margin-bottom: 7px;
         }
 
-        .item-type {
-            color: #999;
-            font-size: 0.8rem;
-            margin-top: 4px;
+        .output {
+            font-size: 0.9rem;
         }
 
-        /* Teaching section */
-
-        .course {
-            margin: 20px 0;
-            padding: 20px;
-            border: 1px solid #e5e5e5;
-            border-radius: 5px;
+        .output a {
+            margin-right: 15px;
         }
 
-        .course h3 {
-            margin-top: 0;
-            font-size: 1.2rem;
-        }
-
-        .course-link {
-            display: inline-block;
-            margin-top: 10px;
+        .empty {
+            color: #888;
+            font-style: italic;
         }
 
         footer {
@@ -144,10 +125,11 @@
             }
 
             nav a {
-                margin-right: 12px;
+                display: inline-block;
+                margin-right: 15px;
+                margin-bottom: 5px;
             }
         }
-
     </style>
 </head>
 
@@ -159,9 +141,8 @@
 
     <header>
         <h1>Neil Kakhandiki</h1>
-
         <div class="subtitle">
-            Mathematics | University of Maryland
+            Mathematics and Computer Science | University of Maryland
         </div>
     </header>
 
@@ -169,48 +150,11 @@
     <!-- NAVIGATION -->
 
     <nav>
-        <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#coursework">Coursework</a>
-        <a href="#papers">Papers</a>
-        <a href="#notes">Notes</a>
         <a href="#teaching">Teaching</a>
-        <a href="#links">Links</a>
+        <a href="#links">Extra Links</a>
     </nav>
-
-
-    <!-- ABOUT -->
-
-    <section id="about">
-
-        <h2>About</h2>
-
-        <p>
-            I am an undergraduate student at the University of
-            Maryland studying Mathematics and Computer Science,
-            with a minor in Physics.
-        </p>
-
-        <p>
-            My mathematical interests include representation theory,
-            geometry, topology, Lie theory, and mathematical physics.
-            I am particularly interested in the connections between
-            these subjects and quantum information.
-        </p>
-
-        <p>
-            This website contains my research, mathematical notes,
-            coursework, and other academic materials.
-        </p>
-
-        <p>
-            Email:
-            <a href="mailto:YOUR_EMAIL">
-                YOUR_EMAIL
-            </a>
-        </p>
-
-    </section>
 
 
     <!-- RESEARCH -->
@@ -219,44 +163,84 @@
 
         <h2>Research</h2>
 
-        <div class="item">
+        <div class="entry">
 
-            <div class="item-title">
-                Thermodynamic Computing
-            </div>
+            <h3>Thermodynamic Computing</h3>
 
             <div class="description">
-                Research on thermodynamic computing, stochastic
-                systems, Bayesian inference, and thermodynamic
-                approaches to computation.
+                Research on thermodynamic computing conducted through the BLUR program at Lawrence Berkeley National Laboratory during Spring 2026.
+            </div>
+
+            <div class="output">
+                Outputs:
+                <a href="pdfs/Heat_Aware_Learning_in_Thermodynamic_Computers_with_Neural_SDEs_in_progress"
+                   target="_blank">
+                    Research Paper (in progress)
+                </a>
+
+                <a href="pdfs/Thermodynamic_Computing_Poster.pdf"
+                   target="_blank">
+                    Poster
+                </a>
             </div>
 
         </div>
 
-        <div class="item">
 
-            <div class="item-title">
-                Inverse Wave Scattering
-            </div>
+        <div class="entry">
+
+            <h3>Inverse Wave Scattering</h3>
 
             <div class="description">
-                Research on inverse wave scattering using
-                diffusion models, physics-informed learning,
-                and rotational equivariance.
+                Research on solving the inverse wave scattering problems using diffusion
+                models conducted through the UMD 2025 Math Summer REU.
+            </div>
+
+            <div class="output">
+                Output:
+                <a href="pdfs/Solving%20the%20Inverse%20Scattering%20Problem%20with%20Diffusion%20Models.pdf"
+                   target="_blank">
+                    Poster
+                </a>
             </div>
 
         </div>
 
-        <div class="item">
 
-            <div class="item-title">
-                Representation Theory and Quantum Information
-            </div>
+        <div class="entry">
+
+            <h3>Representation Theory and Quantum Information</h3>
 
             <div class="description">
-                Independent study of representation theory,
-                noncommutative algebra, and their applications
-                to quantum algorithms.
+                As a current MathQuantum Undergraduate fellow, I am studying representation theory, noncommutative
+                algebra, and category theory and their applications to quantum information science.
+            </div>
+
+            <div class="output">
+                Output:
+                <a href="pdfs/Representation_Theory_and_the_HSP.pdf"
+                   target="_blank">
+                    Thesis (in progress)
+                </a>
+            </div>
+
+        </div>
+
+
+        <div class="entry">
+
+            <h3>Quantum Natural Language Processing</h3>
+
+            <div class="description">
+                Research on improving the feasibility of quantum natural language processing conducted through the
+                FIRE research program at UMD.
+            </div>
+
+            <div class="output">
+                Output:
+                <a href="pdfs/FIRE%20poster.pdf" target="_blank">
+                    Research Poster
+                </a>
             </div>
 
         </div>
@@ -270,107 +254,19 @@
 
         <h2>Coursework</h2>
 
-        <div class="item">
+        <p class="empty">
+            Relevant coursework and lecture notes will be added here.
+        </p>
 
-            <div class="item-title">
-                <a href="pdfs/coursework.pdf" target="_blank">
-                    Relevant Coursework
+        <div class="entry">
+            <h3>List of relevant coursework</h3>
+            <div class="description">
+            </div>
+            <div class="output">
+                <a href="pdfs/Relevant%20Coursework.pdf" target="_blank">
+
                 </a>
             </div>
-
-            <div class="description">
-                A summary of relevant undergraduate and graduate
-                coursework in mathematics, computer science,
-                and physics.
-            </div>
-
-            <div class="item-type">PDF</div>
-
-        </div>
-
-    </section>
-
-
-    <!-- PAPERS AND RESEARCH -->
-
-    <section id="papers">
-
-        <h2>Research Papers & Publications</h2>
-
-        <div class="item">
-
-            <div class="item-title">
-                <a href="pdfs/heat-aware-learning.pdf" target="_blank">
-                    Heat-Aware Learning in Thermodynamic Computing
-                </a>
-            </div>
-
-            <div class="description">
-                Research on heat-aware learning methods and
-                thermodynamic computation.
-            </div>
-
-            <div class="item-type">PDF · Research</div>
-
-        </div>
-
-        <div class="item">
-
-            <div class="item-title">
-                <a href="pdfs/inverse-scattering.pdf" target="_blank">
-                    Solving the Inverse Scattering Problem
-                </a>
-            </div>
-
-            <div class="description">
-                Research on inverse scattering and
-                machine learning methods for wave reconstruction.
-            </div>
-
-            <div class="item-type">PDF · Research</div>
-
-        </div>
-
-        <div class="item">
-
-            <div class="item-title">
-                <a href="pdfs/representation-theory.pdf" target="_blank">
-                    Representation Theory and the Hidden Subgroup Problem
-                </a>
-            </div>
-
-            <div class="description">
-                Notes and research on representation theory
-                and quantum algorithms.
-            </div>
-
-            <div class="item-type">PDF · Research</div>
-
-        </div>
-
-    </section>
-
-
-    <!-- NOTES -->
-
-    <section id="notes">
-
-        <h2>Research Notes</h2>
-
-        <div class="item">
-
-            <div class="item-title">
-                <a href="pdfs/cmsc499a-notes.pdf" target="_blank">
-                    CMSC499A Notes
-                </a>
-            </div>
-
-            <div class="description">
-                Notes from my research with Prof. Mount in computational geometry
-            </div>
-
-            <div class="item-type">PDF · Research notes</div>
-
         </div>
 
     </section>
@@ -382,81 +278,36 @@
 
         <h2>Teaching</h2>
 
-        <div class="course">
+        <div class="entry">
 
             <h3>Quantum Computing Bootcamp</h3>
 
             <div class="description">
                 Undergraduate Quantum Computing Bootcamp,
                 Fall 2025.
-
-                Topics include quantum states, the Bloch sphere,
-                entanglement, quantum gates, quantum teleportation,
-                Grover's algorithm, and Shor's algorithm.
             </div>
 
-            <a class="course-link"
-               href="https://neilprograms.github.io/Quantum-Bootcamp-Website/"
-               target="_blank">
-
-                Visit Course Website →
-
-            </a>
-
-        </div>
-
-        <div class="item">
-
-            <div class="item-title">
-                <a href="pdfs/fire-poster.pdf" target="_blank">
-                    FIRE Research Poster
-                </a>
-            </div>
-
-            <div class="description">
-                Poster presenting undergraduate research
-                conducted through the FIRE program.
-            </div>
-
-            <div class="item-type">PDF · Research Poster</div>
-
-        </div>
-
-        <div class="item">
-
-            <div class="item-title">
-                <a href="pdfs/thermodynamic-computing-poster.pdf"
+            <div class="output">
+                <a href="https://neilprograms.github.io/Quantum-Bootcamp-Website/"
                    target="_blank">
-                    Thermodynamic Computing Poster
+                    Course Website →
                 </a>
             </div>
-
-            <div class="description">
-                Poster presenting research on thermodynamic computing.
-            </div>
-
-            <div class="item-type">PDF · Research Poster</div>
 
         </div>
 
     </section>
 
 
-    <!-- LINKS -->
+    <!-- EXTRA LINKS -->
 
     <section id="links">
 
-        <h2>Links</h2>
+        <h2>Extra Links</h2>
 
-        <div class="item">
+        <div class="entry">
             <a href="https://www.math.umd.edu/" target="_blank">
                 University of Maryland Mathematics Department
-            </a>
-        </div>
-
-        <div class="item">
-            <a href="https://github.com/neilprograms" target="_blank">
-                GitHub
             </a>
         </div>
 
@@ -466,16 +317,11 @@
     <!-- FOOTER -->
 
     <footer>
-
         © 2026 Neil Kakhandiki
-
-        <br>
-
-        Last updated: December 2026
-
     </footer>
 
 </div>
 
 </body>
 </html>
+```
