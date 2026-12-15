@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Mathematics</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+            color: #292929;
+            font-family: Georgia, "Times New Roman", serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 65px auto;
+            padding: 0 25px;
+        }
+
+        header {
+            margin-bottom: 45px;
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            font-weight: normal;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #777;
+            font-size: 1rem;
+        }
+
+        nav {
+            border-bottom: 1px solid #ddd;
+            border-top: 1px solid #ddd;
+            padding: 12px 0;
+            margin: 25px 0 40px;
+        }
+
+        nav a {
+            color: #555;
+            text-decoration: none;
+            margin-right: 25px;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: #000;
+            text-decoration: underline;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: normal;
+            margin-top: 40px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 7px;
+        }
+
+        p {
+            font-size: 1rem;
+        }
+
+        a {
+            color: #315b82;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 15px;
+            padding: 9px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .item-title {
+            font-size: 1rem;
+        }
+
+        .item-description {
+            color: #888;
+            font-size: 0.85rem;
+            text-align: right;
+        }
+
+        footer {
+            margin-top: 65px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #999;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 35px auto;
+            }
+
+            nav a {
+                margin-right: 12px;
+            }
+
+            .item {
+                flex-direction: column;
+                gap: 0;
+            }
+
+            .item-description {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <h1>Your Name</h1>
+        <div class="subtitle">
+            Mathematics Student | University Name
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#notes">Notes</a>
+        <a href="#papers">Papers</a>
+        <a href="#links">Links</a>
+    </nav>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>About</h2>
+
+        <p>
+            I am an undergraduate mathematics student interested in
+            representation theory, geometry, topology, and mathematical
+            physics.
+        </p>
+
+        <p>
+            This website contains my mathematical notes, research,
+            papers, and other resources.
+        </p>
+
+        <p>
+            Email: <a href="mailto:your@email.com">your@email.com</a>
+        </p>
+    </section>
+
+    <!-- RESEARCH -->
+    <section id="research">
+        <h2>Research Interests</h2>
+
+        <p>
+            Representation Theory, Algebraic Geometry, Algebraic Topology,
+            Lie Theory, Quantum Information, and Mathematical Physics.
+        </p>
+    </section>
+
+    <!-- NOTES -->
+    <section id="notes">
+        <h2>Mathematical Notes</h2>
+
+        <p>Lecture notes, expository writing, and independent study.</p>
+
+        <div class="item">
+            <span class="item-title">
+                <a href="pdfs/algebra-notes.pdf" target="_blank">
+                    Abstract Algebra
+                </a>
+            </span>
+            <span class="item-description">PDF · Notes</span>
+        </div>
+
+        <div class="item">
+            <span class="item-title">
+                <a href="pdfs/topology-notes.pdf" target="_blank">
+                    Algebraic Topology
+                </a>
+            </span>
+            <span class="item-description">PDF · Notes</span>
+        </div>
+
+        <div class="item">
+            <span class="item-title">
+                <a href="pdfs/analysis-notes.pdf" target="_blank">
+                    Real Analysis
+                </a>
+            </span>
+            <span class="item-description">PDF · Notes</span>
+        </div>
+
+    </section>
+
+    <!-- PAPERS -->
+    <section id="papers">
+        <h2>Research & Papers</h2>
+
+        <div class="item">
+            <span class="item-title">
+                <a href="pdfs/research-paper.pdf" target="_blank">
+                    Research Paper Title
+                </a>
+            </span>
+            <span class="item-description">PDF</span>
+        </div>
+
+        <div class="item">
+            <span class="item-title">
+                <a href="https://arxiv.org/" target="_blank">
+                    Example External Paper
+                </a>
+            </span>
+            <span class="item-description">arXiv</span>
+        </div>
+
+    </section>
+
+    <!-- LINKS -->
+    <section id="links">
+        <h2>Links</h2>
+
+        <div class="item">
+            <span class="item-title">
+                <a href="https://www.math.umd.edu/" target="_blank">
+                    University Department
+                </a>
+            </span>
+        </div>
+
+        <div class="item">
+            <span class="item-title">
+                <a href="https://arxiv.org/" target="_blank">
+                    arXiv
+                </a>
+            </span>
+        </div>
+
+        <div class="item">
+            <span class="item-title">
+                <a href="https://mathoverflow.net/" target="_blank">
+                    MathOverflow
+                </a>
+            </span>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 Your Name
+        <br>
+        Last updated: December 2026
+    </footer>
+
+</div>
+
+</body>
+</html>
